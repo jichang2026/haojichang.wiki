@@ -16,9 +16,9 @@
 各平台推荐：
 📱 iOS： Karing、Hiddify、Clash mi、FlClash、小火箭Shadowrocket（🚫 需要小火箭的可以订阅[糖果机场](https://candytally.diy/web/#/login?code=1DAHP6CM)节点后免费获取）
 
-🤖 安卓： Karing、Hiddify、Clash meta、FlClash、V2rayN
+🤖 安卓： Karing、Hiddify、Clash meta、FlClash、V2rayNG
 
-💻 PC： Karing、Hiddify、Clash Verge、FlClash
+💻 PC： Karing、Hiddify、Clash Verge、FlClash、V2rayN
 
 ❗ 订阅故障解决方法
 当遇到无法订阅时：
