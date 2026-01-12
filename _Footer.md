@@ -1,12 +1,22 @@
+----------------------------------------------------
+
+以下机场有注册即送体验或签到领取流量的
+
+[TeaCat](https://teacat1.com/#/register?code=ziuX2r3Z) -全网少有的注册即送1天20G
+[Nodesgo](https://www.nodesgo.top/#/register?code=fXnqJOZB) -注册即送10G天20G,2-3天有效
+[Phantom](https://pin.dianping.men/auth/register?code=V1TksbQ0) -注册即送1天10G流量试用
+[宝贝云](https://web1.bby011.com/#/register?code=hS7GuU36)-注册即送10g流量24小时有效
+***
+
 **无法订阅节点时的故障解决方法**
 
 ⬇️ 有的机场指定客户端下载
-请务必使用网站推荐的客户端，配合TUIC/HY2协议节点可获得更佳体验
+请务必使用网站推荐的客户端，比如星链机场要配合TUIC/HY2协议节点可获得更佳体验
 
 各平台推荐：
-📱 iOS： Karing、Hiddify、Clash mi、FlClash、小火箭（🚫 有的不建议使用小火箭）
+📱 iOS： Karing、Hiddify、Clash mi、FlClash、小火箭Shadowrocket（🚫 需要小火箭的可以订阅[糖果机场](https://candytally.diy/web/#/login?code=1DAHP6CM)节点后免费获取）
 
-🤖 安卓： Karing、Hiddify、Clash meta、FlClash
+🤖 安卓： Karing、Hiddify、Clash meta、FlClash、V2rayN
 
 💻 PC： Karing、Hiddify、Clash Verge、FlClash
 
