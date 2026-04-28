@@ -1,13 +1,3 @@
-----------------------------------------------------
-
-以下机场有注册即送体验或签到领取流量的
-
-[TeaCat](https://teacat1.com/#/register?code=ziuX2r3Z) -全网少有的注册即送1天20G
-[Nodesgo](https://www.nodesgo.top/#/register?code=fXnqJOZB) -注册即送10G天20G,2-3天有效
-[Phantom](https://pin.dianping.men/auth/register?code=V1TksbQ0) -注册即送1天10G流量试用
-[宝贝云](https://web1.bby011.com/#/register?code=hS7GuU36)-注册即送10g流量24小时有效
-***
-
 **无法订阅节点时的故障解决方法**
 
 ⬇️ 有的机场指定客户端下载
